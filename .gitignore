@@ -32,3 +32,7 @@ yarn-error.log*
 # local .env files
 /.env.local*
 /.env
+
+# Solo pnpm
+package-lock.json
+yarn.lock

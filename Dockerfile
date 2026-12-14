@@ -1,18 +1,21 @@
 # Multi-stage build for Quasar application
 
 # Stage 1: Build the application
-FROM node:20-alpine AS build
+FROM node:24-alpine AS build
 
 WORKDIR /app
+
+# Enable pnpm via corepack (version comes from package.json "packageManager")
+RUN corepack enable
 
 # Copy all source files first (quasar prepare needs quasar.config.ts)
 COPY . .
 
 # Install dependencies
-RUN npm ci --legacy-peer-deps
+RUN pnpm install --frozen-lockfile
 
 # Build the application for production
-RUN npm run build
+RUN pnpm run build
 
 # Stage 2: Serve the application with Nginx
 FROM nginx:alpine
