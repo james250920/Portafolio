@@ -173,8 +173,8 @@
 <script setup lang="ts">
 import { ref, computed, nextTick } from 'vue';
 import { useQuasar } from 'quasar';
-import { sendEmail } from 'src/service/email.service';
-import { useLanguage } from 'src/composables/useLanguage';
+import { sendEmail } from '@/service/email.service';
+import { useLanguage } from '@/composables/useLanguage';
 
 const { t } = useLanguage();
 

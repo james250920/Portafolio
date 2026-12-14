@@ -66,9 +66,9 @@
 <script setup lang="ts">
 import { computed, ref, onMounted, onUnmounted } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
-import { useLanguage } from 'src/composables/useLanguage';
-import { useTheme } from 'src/composables/useTheme';
-import { scrollToSection } from 'src/composables/useSectionScroll';
+import { useLanguage } from '@/composables/useLanguage';
+import { useTheme } from '@/composables/useTheme';
+import { scrollToSection } from '@/composables/useSectionScroll';
 
 const { currentLang, t, toggleLang } = useLanguage();
 const { currentTheme, toggleTheme } = useTheme();

@@ -157,7 +157,7 @@
 
 <script setup lang="ts">
 import { ref, computed, watch } from 'vue';
-import { useLanguage } from 'src/composables/useLanguage';
+import { useLanguage } from '@/composables/useLanguage';
 
 const { t } = useLanguage();
 

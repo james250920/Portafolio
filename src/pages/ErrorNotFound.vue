@@ -10,7 +10,7 @@
 </template>
 
 <script setup lang="ts">
-import { useLanguage } from 'src/composables/useLanguage';
+import { useLanguage } from '@/composables/useLanguage';
 
 const { t } = useLanguage();
 </script>

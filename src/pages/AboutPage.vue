@@ -159,9 +159,9 @@
 
 <script setup lang="ts">
 import { ref, computed } from 'vue';
-import { useLanguage } from 'src/composables/useLanguage';
-import { useImageDisintegration } from 'src/composables/useImageDisintegration';
-import { scrollToSection } from 'src/composables/useSectionScroll';
+import { useLanguage } from '@/composables/useLanguage';
+import { useImageDisintegration } from '@/composables/useImageDisintegration';
+import { scrollToSection } from '@/composables/useSectionScroll';
 
 const { t } = useLanguage();
 
