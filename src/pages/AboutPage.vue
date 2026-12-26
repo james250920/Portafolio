@@ -203,14 +203,14 @@ const skillCategories = ref([
     skills: [
       {
         name: '.Net',
-        icon: 'https://cdn.simpleicons.org/dotnet/8C6CFF',
+        icon: '/icons/dotnet.svg',
       },
-      { name: 'Express', icon: 'https://cdn.simpleicons.org/express/FFFFFF' },
+      { name: 'Express', icon: '/icons/express.svg' },
       {
         name: 'C#',
-        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg',
+        icon: '/icons/csharp.svg',
       },
-      { name: 'TypeScript', icon: 'https://cdn.simpleicons.org/typescript/3178C6' },
+      { name: 'TypeScript', icon: '/icons/typescript.svg' },
     ],
   },
   {
@@ -218,10 +218,10 @@ const skillCategories = ref([
     icon: 'dns',
     color: 'text-hack-green',
     skills: [
-      { name: 'SQLServer', icon: 'https://logodix.com/logo/1095307.png' },
-      { name: 'PostgreSQL', icon: 'https://cdn.simpleicons.org/postgresql/4169E1' },
-      { name: 'MongoDB', icon: 'https://cdn.simpleicons.org/mongodb/47A248' },
-      { name: 'Firebase', icon: 'https://cdn.simpleicons.org/firebase/FFCA28' },
+      { name: 'SQLServer', icon: '/icons/sqlserver.svg' },
+      { name: 'PostgreSQL', icon: '/icons/postgresql.svg' },
+      { name: 'MongoDB', icon: '/icons/mongodb.svg' },
+      { name: 'Firebase', icon: '/icons/firebase.svg' },
     ],
   },
   {
@@ -231,11 +231,11 @@ const skillCategories = ref([
     skills: [
       {
         name: 'n8n',
-        icon: 'https://cdn.simpleicons.org/n8n/EA4B71',
+        icon: '/icons/n8n.svg',
       },
       {
         name: 'Python',
-        icon: 'https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png',
+        icon: '/icons/python-color.svg',
       },
     ],
   },
@@ -244,13 +244,13 @@ const skillCategories = ref([
     icon: 'build',
     color: 'text-hack-green',
     skills: [
-      { name: 'Git / GitHub', icon: 'https://cdn.simpleicons.org/github/FFFFFF' },
-      { name: 'Docker', icon: 'https://cdn.simpleicons.org/docker/2496ED' },
-      { name: 'Ubuntu', icon: 'https://cdn.simpleicons.org/ubuntu/E95420' },
-      { name: 'Postman', icon: 'https://cdn.simpleicons.org/postman/FF6C37' },
-      { name: 'Azure', icon: 'https://swimburger.net/media/fbqnp2ie/azure.svg' },
-      { name: 'AWS', icon: 'https://www.pngall.com/wp-content/uploads/13/AWS-Logo-PNG-File.png' },
-      { name: 'SQLite', icon: 'https://cdn.simpleicons.org/sqlite/0F80CC' },
+      { name: 'Git / GitHub', icon: '/icons/github.svg' },
+      { name: 'Docker', icon: '/icons/docker.svg' },
+      { name: 'Ubuntu', icon: '/icons/ubuntu.svg' },
+      { name: 'Postman', icon: '/icons/postman.svg' },
+      { name: 'Azure', icon: '/icons/azure.svg' },
+      { name: 'AWS', icon: '/icons/aws.svg' },
+      { name: 'SQLite', icon: '/icons/sqlite.svg' },
     ],
   },
   {
@@ -258,18 +258,18 @@ const skillCategories = ref([
     icon: 'check_circle',
     color: 'text-hack-green',
     skills: [
-      { name: 'K6', icon: 'https://cdn.simpleicons.org/k6/7D64FF' },
-      { name: 'Appium', icon: 'https://cdn.simpleicons.org/appium/662D91' },
+      { name: 'K6', icon: '/icons/k6.svg' },
+      { name: 'Appium', icon: '/icons/appium.svg' },
       {
         name: 'NUnit',
         icon: '/icons/nunit.svg',
       },
-      { name: 'Selenium', icon: 'https://cdn.simpleicons.org/selenium/43B02A' },
-      { name: 'Cypress', icon: 'https://cdn.worldvectorlogo.com/logos/cypress-1.svg' },
-      { name: 'TestRail', icon: 'https://cdn.simpleicons.org/testrail/65C179' },
+      { name: 'Selenium', icon: '/icons/selenium.svg' },
+      { name: 'Cypress', icon: '/icons/cypress.svg' },
+      { name: 'TestRail', icon: '/icons/testrail.svg' },
       {
         name: 'Xray/Jira',
-        icon: 'https://cdn.prod.website-files.com/659bd602c8644fb17135bbe7/659bd602c8644fb17135bf7d_1535446267509.jpeg',
+        icon: '/icons/jira.svg',
       },
     ],
   },
@@ -278,12 +278,12 @@ const skillCategories = ref([
     icon: 'web',
     color: 'text-hack-green',
     skills: [
-      { name: 'React', icon: 'https://www.pngmart.com/files/23/React-Logo-PNG-200x200.png' },
-      { name: 'Angular', icon: 'https://cdn.simpleicons.org/angular/DD0031' },
-      { name: 'HTML5', icon: 'https://cdn.simpleicons.org/html5/E34F26' },
+      { name: 'React', icon: '/icons/react.svg' },
+      { name: 'Angular', icon: '/icons/angular.svg' },
+      { name: 'HTML5', icon: '/icons/html5.svg' },
       {
         name: 'CSS',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Official_CSS_Logo.svg',
+        icon: '/icons/css3.svg',
       },
       {
         name: 'Tailwind',
@@ -296,8 +296,8 @@ const skillCategories = ref([
     icon: 'smartphone',
     color: 'text-hack-green',
     skills: [
-      { name: 'Kotlin', icon: 'https://cdn.simpleicons.org/kotlin/7F52FF' },
-      { name: 'JetPack Compose', icon: 'https://cdn.simpleicons.org/jetpackcompose/4285F4' },
+      { name: 'Kotlin', icon: '/icons/kotlin.svg' },
+      { name: 'JetPack Compose', icon: '/icons/jetpackcompose.svg' },
     ],
   },
 ]);

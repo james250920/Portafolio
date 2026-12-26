@@ -190,17 +190,17 @@ useMeta({
 const bannerURL = `https://${import.meta.env.VITE_IMG_URL}/imagenes/img/banner-1920x1080.webp`;
 
 const heroTech = [
-  { name: '.NET', label: '.NET', icon: 'https://cdn.simpleicons.org/dotnet/8C6CFF' },
-  { name: 'NODE.JS', label: 'Node.js', icon: 'https://cdn.simpleicons.org/nodedotjs/5FA04E' },
-  { name: 'PYTHON', label: 'Python', icon: 'https://cdn.simpleicons.org/python/3776AB' },
+  { name: '.NET', label: '.NET', icon: '/icons/dotnet.svg' },
+  { name: 'NODE.JS', label: 'Node.js', icon: '/icons/nodedotjs.svg' },
+  { name: 'PYTHON', label: 'Python', icon: '/icons/python.svg' },
   {
     name: 'POSTGRESQL',
     label: 'PostgreSQL',
-    icon: 'https://cdn.simpleicons.org/postgresql/4169E1',
+    icon: '/icons/postgresql.svg',
   },
-  { name: 'N8N', label: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4B71' },
-  { name: 'DOCKER', label: 'Docker', icon: 'https://cdn.simpleicons.org/docker/2496ED' },
-  { name: 'LINUX', label: 'Linux', icon: 'https://cdn.simpleicons.org/linux/FCC624' },
+  { name: 'N8N', label: 'n8n', icon: '/icons/n8n.svg' },
+  { name: 'DOCKER', label: 'Docker', icon: '/icons/docker.svg' },
+  { name: 'LINUX', label: 'Linux', icon: '/icons/linux.svg' },
 ];
 
 const heroAreas = [
