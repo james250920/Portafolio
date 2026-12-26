@@ -31,7 +31,7 @@
                 <img ref="profileImage" :src="ImgURL" alt="James Mendoza" class="profile-image" />
                 <div class="status-indicator">
                   <div class="status-dot"></div>
-                  <span class="status-text">ONLINE</span>
+                  <span class="status-text">{{ t('about.openToWork') }}</span>
                 </div>
                 <div class="image-overlay">
                   <p class="name">James Mendoza</p>
@@ -178,34 +178,13 @@ const ImgURL = `https://${import.meta.env.VITE_IMG_URL}/imagenes/img/Matrix.png`
 
 const careerTimeline = computed(() => [
   { year: '2018', event: t('about.timeline.2018') },
-  { year: '2019', event: t('about.timeline.2019') },
   { year: '2021', event: t('about.timeline.2021') },
-  { year: '2022', event: t('about.timeline.2022') },
-  { year: '2023', event: t('about.timeline.2023') },
   { year: '2024', event: t('about.timeline.2024') },
   { year: '2025', event: t('about.timeline.2025') },
   { year: '2026', event: t('about.timeline.2026') },
 ]);
 
 const skillCategories = ref([
-  {
-    name: 'Frontend',
-    icon: 'web',
-    color: 'text-hack-green',
-    skills: [
-      { name: 'React', icon: 'https://www.pngmart.com/files/23/React-Logo-PNG-200x200.png' },
-      { name: 'Angular', icon: 'https://cdn.simpleicons.org/angular/DD0031' },
-      { name: 'HTML5', icon: 'https://cdn.simpleicons.org/html5/E34F26' },
-      {
-        name: 'CSS',
-        icon: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Official_CSS_Logo.svg',
-      },
-      {
-        name: 'Tailwind',
-        icon: '/icons/tailwindcss.svg',
-      },
-    ],
-  },
   {
     name: 'Backend',
     icon: 'storage',
@@ -221,6 +200,46 @@ const skillCategories = ref([
         icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg',
       },
       { name: 'TypeScript', icon: 'https://cdn.simpleicons.org/typescript/3178C6' },
+    ],
+  },
+  {
+    name: 'Databases',
+    icon: 'dns',
+    color: 'text-hack-green',
+    skills: [
+      { name: 'SQLServer', icon: 'https://logodix.com/logo/1095307.png' },
+      { name: 'PostgreSQL', icon: 'https://cdn.simpleicons.org/postgresql/4169E1' },
+      { name: 'MongoDB', icon: 'https://cdn.simpleicons.org/mongodb/47A248' },
+      { name: 'Firebase', icon: 'https://cdn.simpleicons.org/firebase/FFCA28' },
+    ],
+  },
+  {
+    name: 'Automation',
+    icon: 'settings',
+    color: 'text-hack-green',
+    skills: [
+      {
+        name: 'n8n',
+        icon: 'https://cdn.simpleicons.org/n8n/EA4B71',
+      },
+      {
+        name: 'Python',
+        icon: 'https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png',
+      },
+    ],
+  },
+  {
+    name: 'Cloud & DevOps',
+    icon: 'build',
+    color: 'text-hack-green',
+    skills: [
+      { name: 'Git / GitHub', icon: 'https://cdn.simpleicons.org/github/FFFFFF' },
+      { name: 'Docker', icon: 'https://cdn.simpleicons.org/docker/2496ED' },
+      { name: 'Ubuntu', icon: 'https://cdn.simpleicons.org/ubuntu/E95420' },
+      { name: 'Postman', icon: 'https://cdn.simpleicons.org/postman/FF6C37' },
+      { name: 'Azure', icon: 'https://swimburger.net/media/fbqnp2ie/azure.svg' },
+      { name: 'AWS', icon: 'https://www.pngall.com/wp-content/uploads/13/AWS-Logo-PNG-File.png' },
+      { name: 'SQLite', icon: 'https://cdn.simpleicons.org/sqlite/0F80CC' },
     ],
   },
   {
@@ -244,14 +263,21 @@ const skillCategories = ref([
     ],
   },
   {
-    name: 'Databases',
-    icon: 'dns',
+    name: 'Frontend',
+    icon: 'web',
     color: 'text-hack-green',
     skills: [
-      { name: 'SQLServer', icon: 'https://logodix.com/logo/1095307.png' },
-      { name: 'PostgreSQL', icon: 'https://cdn.simpleicons.org/postgresql/4169E1' },
-      { name: 'MongoDB', icon: 'https://cdn.simpleicons.org/mongodb/47A248' },
-      { name: 'Firebase', icon: 'https://cdn.simpleicons.org/firebase/FFCA28' },
+      { name: 'React', icon: 'https://www.pngmart.com/files/23/React-Logo-PNG-200x200.png' },
+      { name: 'Angular', icon: 'https://cdn.simpleicons.org/angular/DD0031' },
+      { name: 'HTML5', icon: 'https://cdn.simpleicons.org/html5/E34F26' },
+      {
+        name: 'CSS',
+        icon: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Official_CSS_Logo.svg',
+      },
+      {
+        name: 'Tailwind',
+        icon: '/icons/tailwindcss.svg',
+      },
     ],
   },
   {
@@ -261,28 +287,6 @@ const skillCategories = ref([
     skills: [
       { name: 'Kotlin', icon: 'https://cdn.simpleicons.org/kotlin/7F52FF' },
       { name: 'JetPack Compose', icon: 'https://cdn.simpleicons.org/jetpackcompose/4285F4' },
-    ],
-  },
-  {
-    name: 'Tools & DevOps',
-    icon: 'build',
-    color: 'text-hack-green',
-    skills: [
-      { name: 'Git / GitHub', icon: 'https://cdn.simpleicons.org/github/FFFFFF' },
-      { name: 'Docker', icon: 'https://cdn.simpleicons.org/docker/2496ED' },
-      { name: 'Ubuntu', icon: 'https://cdn.simpleicons.org/ubuntu/E95420' },
-      { name: 'Postman', icon: 'https://cdn.simpleicons.org/postman/FF6C37' },
-      { name: 'Azure', icon: 'https://swimburger.net/media/fbqnp2ie/azure.svg' },
-      { name: 'AWS', icon: 'https://www.pngall.com/wp-content/uploads/13/AWS-Logo-PNG-File.png' },
-      {
-        name: 'n8n',
-        icon: 'https://cdn.simpleicons.org/n8n/EA4B71',
-      },
-      {
-        name: 'Python',
-        icon: 'https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png',
-      },
-      { name: 'SQLite', icon: 'https://cdn.simpleicons.org/sqlite/0F80CC' },
     ],
   },
 ]);

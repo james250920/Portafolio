@@ -120,16 +120,6 @@
                   >
                     <q-icon name="launch" /> {{ t('projects.liveDemo') }}
                   </a>
-                  <a
-                    v-if="project.githubUrl"
-                    class="action-btn code"
-                    :href="project.githubUrl"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    @click.stop
-                  >
-                    <q-icon name="code" /> {{ t('projects.sourceCode') }}
-                  </a>
                 </div>
               </div>
             </div>
@@ -172,7 +162,6 @@ interface Project {
   image: string;
   status: string;
   liveUrl?: string;
-  githubUrl?: string;
   features?: string[];
 }
 
@@ -229,7 +218,6 @@ const projects = computed<Project[]>(() => [
     image: '/images/projects/centavot.svg',
     status: 'in-progress',
     liveUrl: 'https://centavot.menfroyt-dev.com',
-    githubUrl: 'https://github.com/james250920/Centavot',
   },
 ]);
 
@@ -259,7 +247,7 @@ const hasMoreProjects = computed(() => {
 });
 
 // Methods
-const hasLink = (project: Project) => Boolean(project.liveUrl || project.githubUrl);
+const hasLink = (project: Project) => Boolean(project.liveUrl);
 
 const clearFilters = () => {
   selectedCategory.value = 'all';
@@ -267,7 +255,7 @@ const clearFilters = () => {
 };
 
 const openProjectModal = (project: Project) => {
-  openProject(project.liveUrl || project.githubUrl || '');
+  openProject(project.liveUrl ?? '');
 };
 
 const openProject = (url: string) => {

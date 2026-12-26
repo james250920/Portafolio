@@ -158,21 +158,21 @@ const { chars: roleChars } = useTextScramble(roles);
 
 // SEO: Meta tags dinámicos para la página principal
 useMeta({
-  title: 'James Frank Mendoza Rios | Desarrollador Full Stack | Menfroyt',
+  title: 'James Frank Mendoza Rios | Desarrollador Backend | Menfroyt',
   meta: {
     description: {
       name: 'description',
       content:
-        'James Frank Mendoza Rios - Desarrollador Full Stack especializado en Angular, .NET y FastAPI. Aplicaciones web y móviles, cloud en AWS y Azure, y testing automatizado.',
+        'James Frank Mendoza Rios - Desarrollador Backend especializado en automatización y datos. APIs con .NET y Node.js, automatización con n8n y Python, cloud en AWS y Azure.',
     },
     ogTitle: {
       property: 'og:title',
-      content: 'James Frank Mendoza Rios | Desarrollador Full Stack',
+      content: 'James Frank Mendoza Rios | Desarrollador Backend',
     },
     ogDescription: {
       property: 'og:description',
       content:
-        'Desarrollador Full Stack especializado en Angular, .NET y FastAPI. Web, móvil, cloud y QA.',
+        'Desarrollador Backend · Automatización y Datos. APIs con .NET y Node.js, n8n, Python, AWS y Azure.',
     },
     ogUrl: {
       property: 'og:url',
@@ -190,21 +190,24 @@ useMeta({
 const bannerURL = `https://${import.meta.env.VITE_IMG_URL}/imagenes/img/banner-1920x1080.webp`;
 
 const heroTech = [
-  { name: 'LINUX', label: 'Linux', icon: 'https://cdn.simpleicons.org/linux/FCC624' },
   { name: '.NET', label: '.NET', icon: 'https://cdn.simpleicons.org/dotnet/8C6CFF' },
+  { name: 'NODE.JS', label: 'Node.js', icon: 'https://cdn.simpleicons.org/nodedotjs/5FA04E' },
   { name: 'PYTHON', label: 'Python', icon: 'https://cdn.simpleicons.org/python/3776AB' },
-  { name: 'UBUNTU', label: 'Ubuntu', icon: 'https://cdn.simpleicons.org/ubuntu/E95420' },
-  { name: 'FEDORA', label: 'Fedora', icon: 'https://cdn.simpleicons.org/fedora/51A2DA' },
+  {
+    name: 'POSTGRESQL',
+    label: 'PostgreSQL',
+    icon: 'https://cdn.simpleicons.org/postgresql/4169E1',
+  },
+  { name: 'N8N', label: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4B71' },
   { name: 'DOCKER', label: 'Docker', icon: 'https://cdn.simpleicons.org/docker/2496ED' },
-  { name: 'SPARK', label: 'Spark', icon: 'https://cdn.simpleicons.org/apachespark/E25A1C' },
-  { name: 'HADOOP', label: 'Hadoop', icon: 'https://cdn.simpleicons.org/apachehadoop/66CCFF' },
+  { name: 'LINUX', label: 'Linux', icon: 'https://cdn.simpleicons.org/linux/FCC624' },
 ];
 
 const heroAreas = [
-  { key: 'hero.area.backend', icon: 'dns' },
+  { key: 'hero.area.apis', icon: 'dns' },
   { key: 'hero.area.automation', icon: 'settings' },
-  { key: 'hero.area.security', icon: 'shield' },
   { key: 'hero.area.data', icon: 'storage' },
+  { key: 'hero.area.security', icon: 'shield' },
 ];
 
 // Back to top

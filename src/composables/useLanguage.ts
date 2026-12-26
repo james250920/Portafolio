@@ -20,17 +20,17 @@ const translations: Record<string, Record<Lang, string>> = {
   'toggle.themeDark': { es: 'Cambiar a modo oscuro', en: 'Switch to dark mode' },
 
   // ===================== HERO / HOME =====================
-  'hero.title': { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
+  'hero.title': { es: 'Desarrollador Backend', en: 'Backend Developer' },
   'hero.top': { es: 'Inicio', en: 'Top' },
-  'hero.role': { es: 'Developer', en: 'Developer' },
-  'hero.role2': { es: 'Full Stack', en: 'Full Stack' },
-  'hero.tagline1': { es: 'Tecnología', en: 'Technology' },
-  'hero.tagline2': { es: 'Código', en: 'Code' },
-  'hero.tagline3': { es: 'Soluciones', en: 'Solutions' },
-  'hero.area.backend': { es: 'Backend', en: 'Backend' },
+  'hero.role': { es: 'Desarrollador Backend', en: 'Backend Developer' },
+  'hero.role2': { es: 'Automatización y Datos', en: 'Automation & Data' },
+  'hero.tagline1': { es: '.NET', en: '.NET' },
+  'hero.tagline2': { es: 'Node.js', en: 'Node.js' },
+  'hero.tagline3': { es: 'Python', en: 'Python' },
+  'hero.area.apis': { es: 'APIs REST', en: 'REST APIs' },
   'hero.area.automation': { es: 'Automatización', en: 'Automation' },
-  'hero.area.security': { es: 'Seguridad', en: 'Security' },
-  'hero.area.data': { es: 'Data Engineer', en: 'Data Engineer' },
+  'hero.area.data': { es: 'Datos', en: 'Data' },
+  'hero.area.security': { es: 'Desarrollo seguro', en: 'Secure development' },
   'hero.cta.projects': { es: 'Ver proyectos', en: 'View projects' },
   'hero.cta.contact': { es: 'Contactar', en: 'Contact me' },
   'hero.scroll': { es: 'Ir a Sobre mí', en: 'Go to About me' },
@@ -40,64 +40,55 @@ const translations: Record<string, Record<Lang, string>> = {
   // ===================== ABOUT =====================
   'about.title': { es: 'About.me', en: 'About.me' },
   'about.subtitle': {
-    es: 'Full Stack Software Engineer especializado en Angular, .NET y FastAPI, con experiencia en desarrollo web y mobile, despliegues cloud en AWS y Azure, testing automatizado y arquitectura orientada a escalabilidad y calidad.',
-    en: 'Full Stack Software Engineer specialized in Angular, .NET, and FastAPI, with experience in web and mobile development, cloud deployments on AWS and Azure, automated testing, and architecture focused on scalability and quality.',
+    es: 'Desarrollador Backend especializado en automatización y datos. Construyo APIs con .NET y Node.js sobre PostgreSQL, automatizo procesos con n8n y Python y despliego en AWS y Azure, con pruebas automatizadas y desarrollo seguro.',
+    en: 'Backend Developer specialized in automation and data. I build APIs with .NET and Node.js on PostgreSQL, automate processes with n8n and Python, and deploy to AWS and Azure, with automated testing and secure development.',
   },
   'about.currentFocus1': {
-    es: 'Desarrollo de aplicaciones web y móviles',
-    en: 'Web and mobile application development',
+    es: 'APIs REST con .NET y Node.js sobre PostgreSQL',
+    en: 'REST APIs with .NET and Node.js on PostgreSQL',
   },
   'about.currentFocus2': {
-    es: 'Aprendiendo tecnologías de vanguardia',
-    en: 'Learning cutting-edge technologies',
+    es: 'Automatización de procesos con n8n y Python',
+    en: 'Process automation with n8n and Python',
   },
   'about.currentFocus3': {
-    es: 'Mejorando habilidades en QA y seguridad',
-    en: 'Improving QA and security skills',
+    es: 'Preparando la certificación AWS Developer Associate',
+    en: 'Preparing for the AWS Developer Associate certification',
   },
   'about.expTitle': { es: 'Experiencia profesional', en: 'Professional Experience' },
   'about.ctaTitle': {
-    es: 'Construyamos algo increíble juntos',
-    en: "Let's Build Something Amazing Together",
+    es: '¿Necesitas un backend sólido o automatizar un proceso?',
+    en: 'Need a solid backend or a process automated?',
   },
   'about.ctaContact': { es: 'Contáctame', en: 'Contact Me' },
   'about.ctaProjects': { es: 'Ver proyectos', en: 'View Projects' },
 
   // About - Career Timeline
-  'about.timeline.2018': {
-    es: 'Inicié mi viaje en la programación',
-    en: 'Started my programming journey',
-  },
-  'about.timeline.2019': {
-    es: 'Exploré desarrollo web básico',
-    en: 'Explored basic web development',
-  },
-  'about.timeline.2021': { es: 'Inicio de carrera universitaria', en: 'Started university career' },
-  'about.timeline.2022': {
-    es: 'Aprendí sobre desarrollo web',
-    en: 'Learned about web development',
-  },
-  'about.timeline.2023': {
-    es: 'Aprendí sobre desarrollo móvil',
-    en: 'Learned about mobile development',
+  'about.timeline.2018': { es: 'Empecé a programar por mi cuenta', en: 'Started coding on my own' },
+  'about.timeline.2021': {
+    es: 'Ingresé a Ingeniería de TI y Sistemas en la Universidad ESAN',
+    en: 'Started IT and Systems Engineering at ESAN University',
   },
   'about.timeline.2024': {
-    es: 'Desarrollador Full-Stack en prácticas',
-    en: 'Full-Stack Developer Intern',
+    es: 'Prácticas en Corporación Evly: backend en .NET y PostgreSQL para la Municipalidad de Comas',
+    en: 'Internship at Corporación Evly: .NET and PostgreSQL backend for the Municipality of Comas',
   },
   'about.timeline.2025': {
-    es: 'Actualización de habilidades y conocimientos',
-    en: 'Upgrading skills and knowledge',
+    es: 'Prácticas en Arquitectura TI (Aenza) y AWS Academy Cloud Developing',
+    en: 'IT Architecture internship (Aenza) and AWS Academy Cloud Developing',
   },
-  'about.timeline.2026': { es: 'En proceso...', en: 'In progress...' },
+  'about.timeline.2026': {
+    es: 'Construyo Centavot: API en Node.js y PostgreSQL, en piloto con bodegas de Lima',
+    en: 'Building Centavot: Node.js and PostgreSQL API, piloting with stores in Lima',
+  },
 
   // About - Experiences
   'about.exp1.title': { es: 'Desarrollador Web - Prácticas', en: 'Web Developer - Internship' },
   'about.exp1.company': { es: 'Corporación Evly', en: 'Corporación Evly' },
   'about.exp1.period': { es: '2024 - 2025 (1 año)', en: '2024 - 2025 (1 year)' },
   'about.exp1.desc': {
-    es: 'Implementé funcionalidades backend en .NET Core y PostgreSQL para aplicaciones internas y para la Municipalidad de Comas. Desarrollé componentes frontend con Angular, integrando diseños UX/UI y consumiendo APIs REST. Gestioné control de versiones con Git.',
-    en: 'Implemented backend features in .NET Core and PostgreSQL for internal applications and for the Municipality of Comas. Developed frontend components with Angular, integrating UX/UI designs and consuming REST APIs. Managed version control with Git.',
+    es: 'Desarrollé funcionalidades backend y APIs REST en .NET Core sobre PostgreSQL para sistemas internos y para la Municipalidad de Comas. Las conecté con interfaces en Angular a partir de los diseños UX/UI, con control de versiones en Git.',
+    en: 'Built backend features and REST APIs in .NET Core on PostgreSQL for internal systems and for the Municipality of Comas. Connected them to Angular interfaces built from the UX/UI designs, with version control in Git.',
   },
   'about.exp2.title': {
     es: 'Área de Arquitectura TI - Prácticas',
@@ -106,8 +97,8 @@ const translations: Record<string, Record<Lang, string>> = {
   'about.exp2.company': { es: 'Aenza', en: 'Aenza' },
   'about.exp2.period': { es: '2025 - 2025 (3 meses)', en: '2025 - 2025 (3 months)' },
   'about.exp2.desc': {
-    es: 'Recopilé y documenté información de los sistemas de la organización para facilitar la gobernanza de TI. Apoyé en la implementación de la metodología TIME para estandarizar procesos y mejorar la eficiencia operativa. Realicé validación de datos y análisis para la toma de decisiones técnicas.',
-    en: 'Collected and documented organizational system information to support IT governance. Assisted in implementing the TIME methodology to standardize processes and improve operational efficiency. Performed data validation and analysis for technical decision-making.',
+    es: 'Levanté y documenté el inventario de sistemas de la organización para la gobernanza de TI. Apoyé la aplicación de la metodología TIME (tolerar, invertir, migrar o eliminar cada sistema) y validé y analicé los datos que sustentan esas decisiones técnicas.',
+    en: 'Built and documented the inventory of the organization’s systems for IT governance. Supported the TIME methodology (tolerate, invest, migrate or eliminate each system) and validated and analyzed the data behind those technical decisions.',
   },
   'about.exp3.title': { es: 'Operador Informático - Voluntariado', en: 'IT Operator - Volunteer' },
   'about.exp3.company': { es: 'Pronabec', en: 'Pronabec' },
@@ -119,11 +110,13 @@ const translations: Record<string, Record<Lang, string>> = {
 
   // ===================== PROJECTS =====================
   'projects.title': { es: 'Proyectos.portafolio', en: 'Projects.portfolio' },
-  'projects.subtitle': { es: 'Una muestra de mis trabajos.', en: 'A showcase of my work.' },
+  'projects.subtitle': {
+    es: 'Lo que he construido, del backend a producción.',
+    en: 'What I have built, from the backend to production.',
+  },
   'projects.filterPlaceholder': { es: 'Filtrar por tecnología', en: 'Filter by technology' },
   'projects.viewDetails': { es: 'Abrir proyecto', en: 'Open project' },
   'projects.liveDemo': { es: 'Demo en vivo', en: 'Live Demo' },
-  'projects.sourceCode': { es: 'Código fuente', en: 'Source Code' },
   'projects.loadMore': { es: 'Cargar más proyectos', en: 'Load More Projects' },
   'projects.cat.all': { es: 'Todos', en: 'All' },
   'projects.categoryFilter': { es: 'Filtrar por categoría', en: 'Filter by category' },
@@ -146,8 +139,8 @@ const translations: Record<string, Record<Lang, string>> = {
   // ===================== EDUCATION =====================
   'education.title': { es: 'Education.academic', en: 'Education.academic' },
   'education.subtitle': {
-    es: 'Mi trayectoria académica y certificaciones profesionales.',
-    en: 'My academic journey and professional certifications.',
+    es: 'Ingeniería de TI, nube y bases de datos: la base de lo que construyo.',
+    en: 'IT engineering, cloud and databases: the foundation of what I build.',
   },
   'education.certifications': { es: 'Certificaciones', en: 'Certifications' },
   'education.achievements': { es: 'Logros destacados:', en: 'Key achievements:' },
@@ -166,8 +159,8 @@ const translations: Record<string, Record<Lang, string>> = {
   'education.edu1.period': { es: 'Mar 2021 - Presente', en: 'Mar 2021 - Present' },
   'education.edu1.status': { es: 'En curso', en: 'In progress' },
   'education.edu1.desc': {
-    es: 'Formación integral en desarrollo de software, arquitectura de sistemas, bases de datos, y gestión de proyectos tecnológicos. Enfoque en desarrollo web, móvil y aseguramiento de calidad con énfasis en innovación tecnológica.',
-    en: 'Comprehensive training in software development, system architecture, databases, and technology project management. Focus on web/mobile development and quality assurance with emphasis on technological innovation.',
+    es: 'Formación en desarrollo de software, arquitectura de sistemas, bases de datos y gestión de proyectos tecnológicos. En la carrera me enfoqué en backend, datos y aseguramiento de calidad.',
+    en: 'Training in software development, systems architecture, databases and technology project management. During the degree I focused on backend, data and quality assurance.',
   },
   'education.edu1.a1': {
     es: 'Desarrollo de aplicaciones full-stack con tecnologías modernas',
@@ -181,6 +174,10 @@ const translations: Record<string, Record<Lang, string>> = {
     es: 'Participación en proyectos de desarrollo de software empresarial',
     en: 'Participation in enterprise software development projects',
   },
+  'education.edu1.a4': {
+    es: 'Proyecto Startup: Centavot, en piloto con bodegas de Lima',
+    en: 'Startup Project: Centavot, piloting with stores in Lima',
+  },
   'education.edu2.degree': { es: 'AWS Cloud Developing', en: 'AWS Cloud Developing' },
   'education.edu2.institution': { es: 'AWS Academy', en: 'AWS Academy' },
   'education.edu2.period': { es: 'Sep 2025 - Nov 2025', en: 'Sep 2025 - Nov 2025' },
@@ -189,8 +186,8 @@ const translations: Record<string, Record<Lang, string>> = {
     en: 'Specialized training in Amazon Web Services cloud computing. Cloud architecture learning, service implementation and best practices in cloud-native development.',
   },
   'education.edu2.a1': {
-    es: 'Dominio de servicios principales de AWS (EC2, S3, Lambda, RDS)',
-    en: 'Mastery of core AWS services (EC2, S3, Lambda, RDS)',
+    es: 'Práctica con los servicios principales de AWS (EC2, S3, Lambda, RDS)',
+    en: 'Hands-on practice with core AWS services (EC2, S3, Lambda, RDS)',
   },
   'education.edu2.a2': {
     es: 'Implementación de arquitecturas escalables en la nube',
@@ -204,7 +201,6 @@ const translations: Record<string, Record<Lang, string>> = {
     es: 'Desarrollo de aplicaciones serverless',
     en: 'Serverless application development',
   },
-  'education.cert.awsDev': { es: 'En preparación', en: 'In preparation' },
   'education.cert.dataAnalysis': {
     es: 'Análisis de datos con Excel',
     en: 'Data Analysis with Excel',
@@ -223,8 +219,8 @@ const translations: Record<string, Record<Lang, string>> = {
   // ===================== CONTACT =====================
   'contact.title': { es: 'Contact.exe', en: 'Contact.exe' },
   'contact.subtitle': {
-    es: '¿Listo para colaborar? Construyamos algo increíble juntos.',
-    en: "Ready to collaborate? Let's build something amazing together.",
+    es: '¿Una API que construir, un proceso que automatizar o datos que ordenar? Hablemos.',
+    en: 'An API to build, a process to automate or data to sort out? Let’s talk.',
   },
   'contact.send': { es: 'Enviar mensaje', en: 'Send Message' },
   'contact.name': { es: 'Nombre', en: 'Name' },
@@ -240,11 +236,16 @@ const translations: Record<string, Record<Lang, string>> = {
   },
   'contact.available': { es: 'DISPONIBLE', en: 'AVAILABLE' },
   'contact.location': { es: 'Perú · Remoto', en: 'Peru · Remote' },
+  'contact.specialties': {
+    es: 'Backend · Automatización · Datos',
+    en: 'Backend · Automation · Data',
+  },
   'contact.mascotAlt': {
     es: 'Pingüino y cuervo hacker con lentes verdes, mascotas de DevMenfroyt',
     en: 'Hacker penguin and crow with green glasses, DevMenfroyt mascots',
   },
   'contact.readyProjects': { es: 'Nuevos proyectos', en: 'New projects' },
+  'about.openToWork': { es: 'DISPONIBLE', en: 'OPEN TO WORK' },
   'contact.openOpportunities': { es: 'Abierto a oportunidades', en: 'Open to Opportunities' },
 
   'contact.nameRequired': { es: 'El nombre es requerido', en: 'Name is required' },
@@ -267,6 +268,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'contact.opt.collaboration': { es: 'Colaboración en proyecto', en: 'Project Collaboration' },
   'contact.opt.job': { es: 'Oportunidad laboral', en: 'Job Opportunity' },
   'contact.opt.freelance': { es: 'Trabajo freelance', en: 'Freelance Work' },
+  'contact.opt.other': { es: 'Otro', en: 'Other' },
 };
 
 export function useLanguage() {

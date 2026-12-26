@@ -5,7 +5,7 @@
       <div class="container">
         <div class="header-content">
           <h2 class="page-title animate-slide-up">
-            <q-icon name="terminal" class="text-hack-green" /> Contact.exe
+            <q-icon name="terminal" class="text-hack-green" /> {{ t('contact.title') }}
           </h2>
           <p class="page-subtitle animate-fade-in">
             {{ t('contact.subtitle') }}
@@ -139,7 +139,8 @@
                       {{ t('contact.openOpportunities') }}
                     </div>
                     <div class="info-line">
-                      <span class="text-hack-green">Specialties:</span> Full-Stack Dev
+                      <span class="text-hack-green">Specialties:</span>
+                      {{ t('contact.specialties') }}
                     </div>
                   </div>
                   <div class="terminal-line">status --availability</div>
@@ -199,6 +200,7 @@ const subjectOptions = computed(() => [
   t('contact.opt.collaboration'),
   t('contact.opt.job'),
   t('contact.opt.freelance'),
+  t('contact.opt.other'),
 ]);
 
 // Lista de palabras prohibidas
