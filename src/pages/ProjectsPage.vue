@@ -13,7 +13,7 @@
     </section>
 
     <!-- Filter Section: only useful once there are enough projects to filter -->
-    <section v-if="projects.length > 3" class="filter-section">
+    <section v-if="projects.length > 6" class="filter-section">
       <div class="container">
         <div class="filter-controls">
           <div class="terminal-filter">
@@ -157,7 +157,7 @@ interface Project {
   title: string;
   description: string;
   fullDescription?: string;
-  category: string[];
+  category: Exclude<CategoryKey, 'all'>[];
   technologies: string[];
   image: string;
   status: string;
@@ -185,7 +185,7 @@ const categories = computed(() =>
   (Object.keys(categoryLabels.value) as CategoryKey[]).filter(
     (key) =>
       key === 'all' ||
-      projects.value.some((project) => project.category.includes(categoryLabels.value[key])),
+      projects.value.some((project) => project.category.some((category) => category === key)),
   ),
 );
 
@@ -196,13 +196,12 @@ const techOptions = computed(() =>
   ),
 );
 
-
 const projects = computed<Project[]>(() => [
   {
     id: 1,
     title: 'Centavot',
     description: t('projects.centavot.desc'),
-    category: ['Web', t('projects.cat.mobile')],
+    category: ['web', 'mobile'],
     technologies: [
       'Kotlin',
       'Vue 3',
@@ -226,8 +225,8 @@ const allFilteredProjects = computed(() => {
   let filtered = projects.value;
 
   if (selectedCategory.value !== 'all') {
-    const label = categoryLabels.value[selectedCategory.value];
-    filtered = filtered.filter((project) => project.category.includes(label));
+    const key = selectedCategory.value;
+    filtered = filtered.filter((project) => project.category.some((category) => category === key));
   }
 
   const tech = selectedTech.value;

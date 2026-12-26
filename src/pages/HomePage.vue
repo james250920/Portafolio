@@ -21,8 +21,8 @@
       <div class="hero-overlay">
         <div class="hero-main">
           <h1 class="hero-name">
-            <span class="hero-first">Menfroyt</span>
-            <span class="hero-last">James Mendoza</span>
+            <span class="hero-first">James Mendoza</span>
+            <span class="hero-last">Menfroyt</span>
           </h1>
           <p class="hero-role">
             <span class="sr-only">{{ roles.join(' / ') }}</span>
