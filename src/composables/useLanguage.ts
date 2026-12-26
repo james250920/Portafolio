@@ -128,7 +128,6 @@ const translations: Record<string, Record<Lang, string>> = {
   'projects.categoryFilter': { es: 'Filtrar por categoría', en: 'Filter by category' },
   'projects.status.completed': { es: 'Completado', en: 'Completed' },
   'projects.status.in-progress': { es: 'En desarrollo', en: 'In progress' },
-  'projects.status.practice': { es: 'Práctica', en: 'Practice' },
   'projects.empty': {
     es: 'No hay proyectos con ese filtro.',
     en: 'No projects match that filter.',
@@ -137,16 +136,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'projects.cat.web': { es: 'Web', en: 'Web' },
   'projects.cat.mobile': { es: 'Móvil', en: 'Mobile' },
   'projects.cat.apis': { es: 'APIs', en: 'APIs' },
-  'projects.cat.data': { es: 'Datos', en: 'Data' },
   'projects.cat.tools': { es: 'Herramientas', en: 'Tools' },
-  'projects.etl.desc': {
-    es: 'ETL en Python para la información presupuestal de las empresas del Estado (FONAFE) de 2019 a 2025. Limpia los libros de Excel (presupuesto, estados financieros, flujo de caja e inversiones), normaliza las fechas y los exporta a CSV. Diseñé el modelo de datos (15 entidades) y los diccionarios de empresas y rubros para la siguiente etapa: la carga a base de datos.',
-    en: 'Python ETL for the budget data of Peruvian state-owned companies (FONAFE), 2019 to 2025. Cleans the Excel workbooks (budget, financial statements, cash flow and investments), normalizes the dates and exports them to CSV. I designed the data model (15 entities) and the company and line-item dictionaries for the next stage: loading into a database.',
-  },
-  'projects.scraping.desc': {
-    es: 'Práctica de web scraping con Python: descarga páginas con requests y extrae su contenido con BeautifulSoup. Es la base para automatizar la extracción de datos de sitios web.',
-    en: 'Web scraping practice in Python: fetches pages with requests and extracts their content with BeautifulSoup. The groundwork for automating data extraction from websites.',
-  },
   'projects.centavot.desc': {
     es: 'App web y Android para bodegueros y emprendedores peruanos en RUS/RER: registra ventas y gastos, separa el dinero del negocio y avisa antes de pasar el tope tributario. Funciona sin conexión. Proyecto Startup, Universidad ESAN; en piloto con bodegas de Lima.',
     en: 'Web and Android app for Peruvian shop owners and small businesses under the RUS/RER tax regimes: records sales and expenses, separates business money from personal money and warns before the tax cap is reached. Works offline. Startup Project, ESAN University; piloting with stores in Lima.',

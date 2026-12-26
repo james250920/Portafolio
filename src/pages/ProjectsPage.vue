@@ -167,7 +167,7 @@ interface Project {
 
 // Data
 // Stored as a key so the active filter survives a language switch
-type CategoryKey = 'all' | 'web' | 'mobile' | 'apis' | 'data' | 'tools';
+type CategoryKey = 'all' | 'web' | 'mobile' | 'apis' | 'tools';
 const selectedCategory = ref<CategoryKey>('all');
 const selectedTech = ref<string | null>('');
 const displayedProjects = ref(6);
@@ -177,7 +177,6 @@ const categoryLabels = computed<Record<CategoryKey, string>>(() => ({
   web: 'Web',
   mobile: t('projects.cat.mobile'),
   apis: 'APIs',
-  data: t('projects.cat.data'),
   tools: t('projects.cat.tools'),
 }));
 
@@ -218,24 +217,6 @@ const projects = computed<Project[]>(() => [
     image: '/images/projects/centavot.svg',
     status: 'in-progress',
     liveUrl: 'https://centavot.menfroyt-dev.com',
-  },
-  {
-    id: 2,
-    title: 'SistemasETL',
-    description: t('projects.etl.desc'),
-    category: ['data'],
-    technologies: ['Python', 'pandas', 'Jupyter', 'Excel', 'CSV'],
-    image: '/images/projects/sistemas-etl.svg',
-    status: 'in-progress',
-  },
-  {
-    id: 3,
-    title: 'WebScraping',
-    description: t('projects.scraping.desc'),
-    category: ['data', 'tools'],
-    technologies: ['Python', 'requests', 'BeautifulSoup', 'Jupyter'],
-    image: '/images/projects/web-scraping.svg',
-    status: 'practice',
   },
 ]);
 
@@ -444,6 +425,7 @@ watch(selectedTech, () => {
       flex: 1;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
 
       .project-header {
         display: flex;
@@ -487,13 +469,6 @@ watch(selectedTech, () => {
               background: $hack-yellow;
             }
           }
-
-          &.practice {
-            color: #8b949e;
-            .status-dot {
-              background: #8b949e;
-            }
-          }
         }
       }
 
@@ -521,11 +496,9 @@ watch(selectedTech, () => {
         }
       }
 
-      // The demo button stays at the bottom; text starts under the title
       .project-actions {
         display: flex;
         gap: 0.4rem;
-        margin-top: auto;
 
         .action-btn {
           min-height: 44px;
