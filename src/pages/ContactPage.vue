@@ -27,6 +27,7 @@
                   <label for="name" class="form-label">{{ t('contact.name') }}</label>
                   <q-input
                     v-model="form.name"
+                    maxlength="100"
                     for="name"
                     autocomplete="name"
                     aria-required="true"
@@ -43,6 +44,7 @@
                   <label for="email" class="form-label">{{ t('contact.email') }}</label>
                   <q-input
                     v-model="form.email"
+                    maxlength="254"
                     for="email"
                     type="email"
                     autocomplete="email"
@@ -84,6 +86,7 @@
                   <label for="message" class="form-label">{{ t('contact.message') }}</label>
                   <q-input
                     v-model="form.message"
+                    maxlength="5000"
                     for="message"
                     type="textarea"
                     aria-required="true"
@@ -100,6 +103,18 @@
                   />
                 </div>
 
+                <!-- Honeypot: hidden from people and screen readers, bots fill it in -->
+                <div class="form-trap" aria-hidden="true">
+                  <label for="website">Website</label>
+                  <input
+                    id="website"
+                    v-model="honeypot"
+                    name="website"
+                    type="text"
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                </div>
                 <div class="form-actions">
                   <button type="submit" class="hack-button primary" :disabled="sending">
                     <q-spinner v-if="sending" size="1.1em" />
@@ -190,7 +205,7 @@
 <script setup lang="ts">
 import { ref, computed, nextTick } from 'vue';
 import { useQuasar } from 'quasar';
-import { sendEmail } from '@/service/email.service';
+import { sendContactMessage, TooManyMessagesError } from '@/service/email.service';
 import { useLanguage } from '@/composables/useLanguage';
 
 const { t } = useLanguage();
@@ -211,6 +226,7 @@ const form = ref({
   subject: '',
   message: '',
 });
+const honeypot = ref('');
 
 const contactEmail = 'jamesfrankmendozarios@gmail.com';
 const newTab = { target: '_blank', rel: 'noopener noreferrer' };
@@ -296,59 +312,7 @@ const sendMessage = async () => {
 
   sending.value = true;
   try {
-    await sendEmail({
-      sender: {
-        email: 'jamesfrankmendozarios@gmail.com',
-        name: 'Portafolio',
-      },
-      to: [
-        {
-          email: 'jamesfrankmendozarios@gmail.com',
-          name: form.value.name,
-        },
-      ],
-      subject: form.value.subject,
-      htmlContent: `
-          <div style="font-family: Arial, Helvetica, sans-serif; color: #333; line-height: 1.6;">
-  <h2 style="color: #2c3e50; border-bottom: 2px solid #eaeaea; padding-bottom: 8px;">
-    📩 Nuevo mensaje de contacto
-  </h2>
-
-  <table width="100%" cellpadding="6" cellspacing="0" style="border-collapse: collapse; margin-top: 10px;">
-    <tr>
-      <td style="font-weight: bold; width: 90px;">De:</td>
-      <td>${form.value.name}</td>
-    </tr>
-    <tr>
-      <td style="font-weight: bold;">Email:</td>
-      <td>
-        <a href="mailto:${form.value.email}" style="color: #1a73e8; text-decoration: none;">
-          ${form.value.email}
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td style="font-weight: bold;">Asunto:</td>
-      <td>${form.value.subject}</td>
-    </tr>
-  </table>
-
-  <hr style="border: none; border-top: 1px solid #eaeaea; margin: 20px 0;">
-
-  <h3 style="margin-bottom: 8px; color: #2c3e50;">Mensaje</h3>
-
-  <div style="background-color: #f9f9f9; padding: 12px; border-radius: 6px;">
-    ${form.value.message.replace(/\n/g, '<br>')}
-  </div>
-
-  <p style="margin-top: 20px; font-size: 12px; color: #777;">
-    Este mensaje fue enviado desde el formulario de contacto del sitio web.
-  </p>
-</div>
-
-        `,
-      textContent: form.value.message,
-    });
+    await sendContactMessage({ ...form.value, website: honeypot.value });
 
     $q.notify({
       type: 'positive',
@@ -375,7 +339,9 @@ const sendMessage = async () => {
     $q.notify({
       type: 'negative',
       message: t('contact.error'),
-      caption: t('contact.errorCaption'),
+      caption: t(
+        error instanceof TooManyMessagesError ? 'contact.errorRateLimit' : 'contact.errorCaption',
+      ),
       icon: 'error',
       position: 'top',
     });
@@ -559,6 +525,14 @@ const sendMessage = async () => {
       }
     }
   }
+}
+
+.form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 // Custom input styles

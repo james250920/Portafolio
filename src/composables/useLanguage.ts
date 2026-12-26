@@ -268,6 +268,10 @@ const translations: Record<string, Record<Lang, string>> = {
     es: 'Por favor, intenta de nuevo más tarde.',
     en: 'Please try again later.',
   },
+  'contact.errorRateLimit': {
+    es: 'Enviaste varios mensajes seguidos. Intenta de nuevo en unos minutos.',
+    en: 'You sent several messages in a row. Please try again in a few minutes.',
+  },
   'contact.opt.collaboration': { es: 'Colaboración en proyecto', en: 'Project Collaboration' },
   'contact.opt.job': { es: 'Oportunidad laboral', en: 'Job Opportunity' },
   'contact.opt.freelance': { es: 'Trabajo freelance', en: 'Freelance Work' },

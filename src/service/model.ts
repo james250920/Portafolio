@@ -1,12 +1,8 @@
-export interface EmailContact {
-  email: string;
+export interface ContactMessage {
   name: string;
-}
-
-export interface sendEmailParams {
-  sender: EmailContact;
-  to: EmailContact[];
+  email: string;
   subject: string;
-  htmlContent: string;
-  textContent?: string;
+  message: string;
+  // Honeypot: hidden from people, filled in by bots
+  website: string;
 }
