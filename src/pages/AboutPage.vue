@@ -308,30 +308,21 @@ const experiences = computed(() => [
     company: t('about.exp1.company'),
     period: t('about.exp1.period'),
     description: t('about.exp1.desc'),
-    technologies: [
-      'Angular',
-      'Node.js',
-      'PostgreSQL',
-      'AWS',
-      'Express',
-      'Git',
-      '.NET Core',
-      'Azure',
-    ],
+    technologies: ['.NET Core', 'C#', 'PostgreSQL', 'Angular', 'Azure', 'Docker', 'Git', 'GitHub'],
   },
   {
     title: t('about.exp2.title'),
     company: t('about.exp2.company'),
     period: t('about.exp2.period'),
     description: t('about.exp2.desc'),
-    technologies: ['Metodología TIME', 'Excel', 'Sass'],
+    technologies: ['Metodología TIME', 'Gobierno de TI', 'Excel'],
   },
   {
     title: t('about.exp3.title'),
     company: t('about.exp3.company'),
     period: t('about.exp3.period'),
     description: t('about.exp3.desc'),
-    technologies: ['Microsoft Office', 'QR lector'],
+    technologies: ['Soporte técnico'],
   },
 ]);
 </script>

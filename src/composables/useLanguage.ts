@@ -85,27 +85,33 @@ const translations: Record<string, Record<Lang, string>> = {
   // About - Experiences
   'about.exp1.title': { es: 'Desarrollador Web - Prácticas', en: 'Web Developer - Internship' },
   'about.exp1.company': { es: 'Corporación Evly', en: 'Corporación Evly' },
-  'about.exp1.period': { es: '2024 - 2025 (1 año)', en: '2024 - 2025 (1 year)' },
+  'about.exp1.period': {
+    es: 'Ago 2024 – Ago 2025 · 1 año · Remoto',
+    en: 'Aug 2024 – Aug 2025 · 1 year · Remote',
+  },
   'about.exp1.desc': {
-    es: 'Desarrollé funcionalidades backend y APIs REST en .NET Core sobre PostgreSQL para sistemas internos y para la Municipalidad de Comas. Las conecté con interfaces en Angular a partir de los diseños UX/UI, con control de versiones en Git.',
-    en: 'Built backend features and REST APIs in .NET Core on PostgreSQL for internal systems and for the Municipality of Comas. Connected them to Angular interfaces built from the UX/UI designs, with version control in Git.',
+    es: 'Desarrollé APIs REST en .NET Core sobre PostgreSQL para sistemas internos y para la Municipalidad de Comas, y las conecté con interfaces en Angular a partir de los diseños UX/UI. Desplegué los servicios en Microsoft Azure con Docker y trabajé con Git y GitHub.',
+    en: 'Built REST APIs in .NET Core on PostgreSQL for internal systems and for the Municipality of Comas, and connected them to Angular interfaces built from the UX/UI designs. Deployed the services to Microsoft Azure with Docker and worked with Git and GitHub.',
   },
   'about.exp2.title': {
-    es: 'Área de Arquitectura TI - Prácticas',
-    en: 'IT Architecture Area - Internship',
+    es: 'Practicante de Arquitectura de TI',
+    en: 'IT Architecture Intern',
   },
   'about.exp2.company': { es: 'Aenza', en: 'Aenza' },
-  'about.exp2.period': { es: '2025 - 2025 (3 meses)', en: '2025 - 2025 (3 months)' },
+  'about.exp2.period': {
+    es: 'Feb 2025 – Abr 2025 · 3 meses · Lima',
+    en: 'Feb 2025 – Apr 2025 · 3 months · Lima',
+  },
   'about.exp2.desc': {
     es: 'Levanté y documenté el inventario de sistemas de la organización para la gobernanza de TI. Apoyé la aplicación de la metodología TIME (tolerar, invertir, migrar o eliminar cada sistema) y validé y analicé los datos que sustentan esas decisiones técnicas.',
     en: 'Built and documented the inventory of the organization’s systems for IT governance. Supported the TIME methodology (tolerate, invest, migrate or eliminate each system) and validated and analyzed the data behind those technical decisions.',
   },
   'about.exp3.title': { es: 'Operador Informático - Voluntariado', en: 'IT Operator - Volunteer' },
   'about.exp3.company': { es: 'Pronabec', en: 'Pronabec' },
-  'about.exp3.period': { es: '2024 - 2024', en: '2024 - 2024' },
+  'about.exp3.period': { es: 'May 2024 – Jun 2024 · Lima', en: 'May 2024 – Jun 2024 · Lima' },
   'about.exp3.desc': {
-    es: 'Examen Nacional de Preselección del concurso Beca de Excelencia Académica para Hijos de Docentes, convocatoria 2024.',
-    en: "National Pre-selection Exam for the Academic Excellence Scholarship for Teachers' Children, 2024 call.",
+    es: 'Soporte técnico durante el Examen Nacional de Preselección del concurso Beca de Excelencia Académica para Hijos de Docentes, convocatoria 2024.',
+    en: "Technical support during the National Pre-selection Exam for the Academic Excellence Scholarship for Teachers' Children, 2024 call.",
   },
 
   // ===================== PROJECTS =====================
