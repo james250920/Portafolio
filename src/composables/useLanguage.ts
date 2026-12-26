@@ -249,6 +249,10 @@ const translations: Record<string, Record<Lang, string>> = {
   'contact.emailLink': { es: 'Correo', en: 'Email' },
   'contact.readyProjects': { es: 'Nuevos proyectos', en: 'New projects' },
   'about.openToWork': { es: 'DISPONIBLE', en: 'OPEN TO WORK' },
+  'about.coffee.password': { es: 'contraseña', en: 'password' },
+  'about.coffee.grinding': { es: 'moliendo', en: 'grinding' },
+  'about.coffee.ready': { es: 'cafecito listo. temp', en: 'coffee ready. temp' },
+  'about.coffee.temp': { es: 'riquito', en: 'just right' },
   'contact.openOpportunities': { es: 'Abierto a oportunidades', en: 'Open to Opportunities' },
 
   'contact.nameRequired': { es: 'El nombre es requerido', en: 'Name is required' },

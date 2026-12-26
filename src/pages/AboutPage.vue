@@ -22,13 +22,20 @@
           <div class="profile-info">
             <div
               class="profile-photo"
-              :class="{ 'is-disintegrating': disintegrationActive }"
+              :class="{ 'is-disintegrating': disintegrationActive, 'image-failed': imageFailed }"
               @pointerenter="enterDisintegration"
               @pointerleave="leaveDisintegration"
               @pointercancel="leaveDisintegration"
             >
+              <CoffeeTerminal :playing="disintegrationActive || imageFailed" />
               <div ref="profileContainer" class="profile-image-container">
-                <img ref="profileImage" :src="ImgURL" alt="James Mendoza" class="profile-image" />
+                <img
+                  ref="profileImage"
+                  :src="ImgURL"
+                  alt="James Mendoza"
+                  class="profile-image"
+                  @error="imageFailed = true"
+                />
                 <div class="status-indicator">
                   <div class="status-dot"></div>
                   <span class="status-text">{{ t('about.openToWork') }}</span>
@@ -162,6 +169,7 @@ import { ref, computed } from 'vue';
 import { useLanguage } from '@/composables/useLanguage';
 import { useImageDisintegration } from '@/composables/useImageDisintegration';
 import { scrollToSection } from '@/composables/useSectionScroll';
+import CoffeeTerminal from '@/components/CoffeeTerminal.vue';
 
 const { t } = useLanguage();
 
@@ -173,6 +181,9 @@ const {
   enter: enterDisintegration,
   leave: leaveDisintegration,
 } = useImageDisintegration();
+
+// Si la foto no carga, se ve la animación del programador tomando café.
+const imageFailed = ref(false);
 
 const ImgURL = `https://${import.meta.env.VITE_IMG_URL}/imagenes/img/Matrix.png`;
 
@@ -368,6 +379,34 @@ const experiences = computed(() => [
       pointer-events: none;
       opacity: 0;
       z-index: 11;
+    }
+
+    // La animación del café solo se ve si la foto se desintegra o no carga.
+    :deep(.coffee-terminal) {
+      visibility: hidden;
+    }
+
+    &.is-disintegrating :deep(.coffee-terminal),
+    &.image-failed :deep(.coffee-terminal) {
+      visibility: visible;
+    }
+
+    // Sin foto, la escena sube para no quedar bajo el nombre.
+    &.image-failed :deep(.coffee-screen) {
+      justify-content: flex-start;
+      padding-top: 1.5rem;
+    }
+
+    &.image-failed {
+      .profile-image-container {
+        background: transparent;
+        border-color: transparent;
+        box-shadow: none;
+      }
+
+      .profile-image {
+        visibility: hidden;
+      }
     }
 
     &.is-disintegrating {
