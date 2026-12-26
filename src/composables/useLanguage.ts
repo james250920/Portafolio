@@ -138,51 +138,9 @@ const translations: Record<string, Record<Lang, string>> = {
   'projects.cat.mobile': { es: 'Móvil', en: 'Mobile' },
   'projects.cat.apis': { es: 'APIs', en: 'APIs' },
   'projects.cat.tools': { es: 'Herramientas', en: 'Tools' },
-  'projects.p1.title': {
-    es: 'Plataforma e-commerce web | móvil',
-    en: 'E-Commerce Platform Web | Mobile',
-  },
-  'projects.p1.desc': {
-    es: 'Solución de comercio electrónico full-stack con características avanzadas e interfaz moderna.',
-    en: 'Full-stack e-commerce solution with advanced features and modern interface.',
-  },
-  'projects.p1.fullDesc': {
-    es: 'Una plataforma de comercio electrónico integral construida con tecnologías modernas. Las características incluyen autenticación de usuarios, catálogo de productos, carrito de compras, integración de pagos, gestión de pedidos y panel de administración.',
-    en: 'A comprehensive e-commerce platform built with modern technologies. Features include user authentication, product catalog, shopping cart, payment integration, order management, and admin panel.',
-  },
-  'projects.p1.f1': {
-    es: 'Autenticación y autorización de usuarios',
-    en: 'User authentication and authorization',
-  },
-  'projects.p1.f2': {
-    es: 'Catálogo de productos con búsqueda y filtros',
-    en: 'Product catalog with search and filters',
-  },
-  'projects.p1.f3': {
-    es: 'Carrito de compras y proceso de pago',
-    en: 'Shopping cart and checkout process',
-  },
-  'projects.p1.f4': { es: 'Integración de pagos con Stripe', en: 'Stripe payment integration' },
-  'projects.p1.f5': { es: 'Sistema de gestión de pedidos', en: 'Order management system' },
-  'projects.p1.f6': {
-    es: 'Panel de administración para gestión de inventario',
-    en: 'Admin panel for inventory management',
-  },
-  'projects.p2.desc': {
-    es: 'Herramienta de gestión educativa para estudiantes universitarios.',
-    en: 'Educational management tool for university students.',
-  },
-  'projects.p3.desc': {
-    es: 'Aplicación móvil para organización de herramientas y recursos de estudio.',
-    en: 'Mobile app for organizing study tools and resources.',
-  },
-  'projects.p4.desc': {
-    es: 'Aplicación móvil para el seguimiento de denuncias ciudadanas.',
-    en: 'Mobile app for tracking citizen reports.',
-  },
-  'projects.p5.desc': {
-    es: 'Aplicación web educativa para aprendizaje interactivo.',
-    en: 'Educational web app for interactive learning.',
+  'projects.centavot.desc': {
+    es: 'App web y Android para bodegueros y emprendedores peruanos en RUS/RER: registra ventas y gastos, separa el dinero del negocio y avisa antes de pasar el tope tributario. Funciona sin conexión. Proyecto Startup, Universidad ESAN; en piloto con bodegas de Lima.',
+    en: 'Web and Android app for Peruvian shop owners and small businesses under the RUS/RER tax regimes: records sales and expenses, separates business money from personal money and warns before the tax cap is reached. Works offline. Startup Project, ESAN University; piloting with stores in Lima.',
   },
 
   // ===================== EDUCATION =====================

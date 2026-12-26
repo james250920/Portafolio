@@ -12,8 +12,8 @@
       </div>
     </section>
 
-    <!-- Filter Section -->
-    <section class="filter-section">
+    <!-- Filter Section: only useful once there are enough projects to filter -->
+    <section v-if="projects.length > 3" class="filter-section">
       <div class="container">
         <div class="filter-controls">
           <div class="terminal-filter">
@@ -207,79 +207,29 @@ const techOptions = computed(() =>
   ),
 );
 
-const IMG_BASE_URL = import.meta.env.VITE_IMG_URL;
 
 const projects = computed<Project[]>(() => [
   {
     id: 1,
-    title: t('projects.p1.title'),
-    description: t('projects.p1.desc'),
-    fullDescription: t('projects.p1.fullDesc'),
+    title: 'Centavot',
+    description: t('projects.centavot.desc'),
     category: ['Web', t('projects.cat.mobile')],
     technologies: [
-      'Angular',
+      'Kotlin',
+      'Vue 3',
+      'Quasar (PWA)',
       'Node.js',
-      'PostgreSQL',
+      'Express',
       'TypeScript',
-      'Docker',
-      'Flutter',
+      'PostgreSQL',
+      'Prisma',
       'Firebase',
+      'Docker',
     ],
-    image: `https://${IMG_BASE_URL}/imagenes/img/logo.jpg`,
+    image: '/images/projects/centavot.svg',
     status: 'in-progress',
-    liveUrl: '',
-    githubUrl: '',
-    features: [
-      t('projects.p1.f1'),
-      t('projects.p1.f2'),
-      t('projects.p1.f3'),
-      t('projects.p1.f4'),
-      t('projects.p1.f5'),
-      t('projects.p1.f6'),
-    ],
-  },
-  {
-    id: 2,
-    title: 'StudyOso',
-    description: t('projects.p2.desc'),
-    fullDescription: '',
-    category: [t('projects.cat.mobile')],
-    technologies: ['JetPack Compose', 'Kotlin', 'SQLite', 'Firebase'],
-    image: `https://${IMG_BASE_URL}/imagenes/img/studyoso.png`,
-    status: 'completed',
-    liveUrl: '',
-    githubUrl: '',
-    features: [],
-  },
-  {
-    id: 3,
-    title: 'Impulso',
-    description: t('projects.p3.desc'),
-    category: [t('projects.cat.mobile')],
-    technologies: ['JetPack Compose', 'Kotlin', 'SQLite', 'Firebase'],
-    image: `https://${IMG_BASE_URL}/imagenes/img/Impluso.png`,
-    status: 'completed',
-    githubUrl: '',
-  },
-  {
-    id: 4,
-    title: 'Zentry Tracker',
-    description: t('projects.p4.desc'),
-    category: [t('projects.cat.mobile')],
-    technologies: ['Flutter', 'Firebase', 'PostgreSQL'],
-    image: `https://${IMG_BASE_URL}/imagenes/img/logo.jpg`,
-    status: 'in-progress',
-  },
-  {
-    id: 5,
-    title: 'AprendePe',
-    description: t('projects.p5.desc'),
-    category: ['Web'],
-    technologies: ['React', 'PostgreSQL', 'TypeScript', 'SCSS', '.Net'],
-    image: `https://${IMG_BASE_URL}/imagenes/img/aprendePE.png`,
-    status: 'completed',
-    liveUrl: 'https://james250920.github.io/EnsenaPe/',
-    githubUrl: 'https://github.com/james250920/EnsenaPe',
+    liveUrl: 'https://centavot.menfroyt-dev.com',
+    githubUrl: 'https://github.com/james250920/Centavot',
   },
 ]);
 
