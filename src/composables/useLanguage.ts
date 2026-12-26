@@ -40,8 +40,8 @@ const translations: Record<string, Record<Lang, string>> = {
   // ===================== ABOUT =====================
   'about.title': { es: 'About.me', en: 'About.me' },
   'about.subtitle': {
-    es: 'Desarrollador Backend especializado en automatización y datos. Construyo APIs con .NET y Node.js sobre PostgreSQL, automatizo procesos con n8n y Python y despliego en AWS y Azure, con pruebas automatizadas y desarrollo seguro.',
-    en: 'Backend Developer specialized in automation and data. I build APIs with .NET and Node.js on PostgreSQL, automate processes with n8n and Python, and deploy to AWS and Azure, with automated testing and secure development.',
+    es: 'Backend Developer especializado en ingeniería de datos, automatización. Construyo APIs escalables (.NET, Node.js, PostgreSQL), orquesto procesos con Python. Despliegue en nube (AWS, Azure) priorizando seguridad, calidad de código.',
+    en: 'Backend Developer specialized in data engineering and automation. I build scalable APIs (.NET, Node.js, PostgreSQL) and orchestrate processes with Python. Cloud deployment (AWS, Azure) with a focus on security and code quality.',
   },
   'about.currentFocus1': {
     es: 'APIs REST con .NET y Node.js sobre PostgreSQL',
