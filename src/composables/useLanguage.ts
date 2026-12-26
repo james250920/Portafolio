@@ -151,68 +151,58 @@ const translations: Record<string, Record<Lang, string>> = {
   'education.certifications': { es: 'Certificaciones', en: 'Certifications' },
   'education.achievements': { es: 'Logros destacados:', en: 'Key achievements:' },
   'education.verifyCert': { es: 'Verificar certificado', en: 'Verify Certificate' },
-  'education.coursesTitle': {
-    es: 'Cursos y formación continua',
-    en: 'Courses & Continuous Learning',
-  },
-  'education.course': { es: 'curso', en: 'course' },
-  'education.courses': { es: 'cursos', en: 'courses' },
   'education.edu1.degree': {
     es: 'Ingeniería de Tecnologías de Información y Sistemas',
     en: 'Information Technology and Systems Engineering',
   },
   'education.edu1.institution': { es: 'Universidad ESAN', en: 'ESAN University' },
   'education.edu1.period': { es: 'Mar 2021 - Presente', en: 'Mar 2021 - Present' },
-  'education.edu1.status': { es: 'En curso', en: 'In progress' },
+  'education.edu1.status': { es: '8.º ciclo · En curso', en: '8th semester · In progress' },
   'education.edu1.desc': {
     es: 'Formación en desarrollo de software, arquitectura de sistemas, bases de datos y gestión de proyectos tecnológicos. En la carrera me enfoqué en backend, datos y aseguramiento de calidad.',
     en: 'Training in software development, systems architecture, databases and technology project management. During the degree I focused on backend, data and quality assurance.',
   },
   'education.edu1.a1': {
-    es: 'Desarrollo de aplicaciones full-stack con tecnologías modernas',
-    en: 'Full-stack application development with modern technologies',
+    es: 'Becario Pronabec por Excelencia Académica',
+    en: 'Pronabec Academic Excellence scholarship holder',
   },
   'education.edu1.a2': {
-    es: 'Implementación de metodologías ágiles en proyectos académicos',
-    en: 'Implementation of agile methodologies in academic projects',
+    es: '2.º puesto en la Hackathon PRODUCE CIRCULAR (2025)',
+    en: '2nd place at the PRODUCE CIRCULAR Hackathon (2025)',
   },
   'education.edu1.a3': {
-    es: 'Participación en proyectos de desarrollo de software empresarial',
-    en: 'Participation in enterprise software development projects',
+    es: '2.º puesto en Proyectos Móviles NTTDATA',
+    en: '2nd place at NTTDATA Mobile Projects',
   },
   'education.edu1.a4': {
     es: 'Proyecto Startup: Centavot, en piloto con bodegas de Lima',
     en: 'Startup Project: Centavot, piloting with stores in Lima',
   },
+  'education.edu1.a5': {
+    es: 'Delegado académico en Ethical Hacking, Redes, Sistemas Operativos y Desarrollo Móvil',
+    en: 'Class representative in Ethical Hacking, Networks, Operating Systems and Mobile Development',
+  },
   'education.edu2.degree': { es: 'AWS Cloud Developing', en: 'AWS Cloud Developing' },
   'education.edu2.institution': { es: 'AWS Academy', en: 'AWS Academy' },
   'education.edu2.period': { es: 'Sep 2025 - Nov 2025', en: 'Sep 2025 - Nov 2025' },
   'education.edu2.desc': {
-    es: 'Formación especializada en servicios de computación en la nube de Amazon Web Services. Aprendizaje de arquitecturas cloud, implementación de servicios y mejores prácticas en desarrollo cloud-native.',
-    en: 'Specialized training in Amazon Web Services cloud computing. Cloud architecture learning, service implementation and best practices in cloud-native development.',
+    es: 'Formación en servicios cloud, redes, cómputo y despliegue en AWS. Finalizado.',
+    en: 'Training in AWS cloud services, networking, compute and deployment. Completed.',
   },
   'education.edu2.a1': {
     es: 'Práctica con los servicios principales de AWS (EC2, S3, Lambda, RDS)',
     en: 'Hands-on practice with core AWS services (EC2, S3, Lambda, RDS)',
   },
   'education.edu2.a2': {
-    es: 'Implementación de arquitecturas escalables en la nube',
-    en: 'Implementation of scalable cloud architectures',
-  },
-  'education.edu2.a3': {
-    es: 'Gestión de bases de datos y almacenamiento en AWS',
-    en: 'AWS database and storage management',
-  },
-  'education.edu2.a4': {
-    es: 'Desarrollo de aplicaciones serverless',
-    en: 'Serverless application development',
+    es: 'Laboratorios de redes, cómputo y despliegue de aplicaciones',
+    en: 'Labs on networking, compute and application deployment',
   },
   'education.cert.dataAnalysis': {
     es: 'Análisis de datos con Excel',
     en: 'Data Analysis with Excel',
   },
   'education.cert.sqlServer': { es: 'Actualización SQL Server 2022', en: 'SQL Server 2022 Update' },
-  'education.courseCat.webDev': { es: 'Desarrollo Web', en: 'Web Development' },
+  'education.cert.dotnet': { es: 'Curso de .NET', en: '.NET course' },
 
   // ===================== 404 =====================
   'notFound.title': { es: 'Página no encontrada', en: 'Page not found' },

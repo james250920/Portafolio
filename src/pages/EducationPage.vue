@@ -98,7 +98,7 @@
               <div class="cert-info">
                 <h3 class="cert-name">{{ cert.name }}</h3>
                 <h4 class="cert-issuer">{{ cert.issuer }}</h4>
-                <div class="cert-date">
+                <div v-if="cert.date" class="cert-date">
                   <q-icon name="event" size="1rem" />
                   {{ cert.date }}
                 </div>
@@ -111,62 +111,6 @@
                 <button class="action-btn verify" @click="openUrl(cert.verifyUrl)">
                   <q-icon name="verified" /> {{ t('education.verifyCert') }}
                 </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Courses Section -->
-    <section class="courses-section">
-      <div class="container">
-        <h2 class="section-title">
-          <q-icon name="menu_book" class="text-hack-green" /> {{ t('education.coursesTitle') }}
-        </h2>
-        <div class="terminal-wrapper">
-          <div class="terminal">
-            <div class="terminal-header">
-              <div class="dot red"></div>
-              <div class="dot yellow"></div>
-              <div class="dot green"></div>
-              <span class="terminal-title">~/education/courses.list</span>
-            </div>
-            <div class="terminal-content">
-              <div class="terminal-line">ls -la courses/ --group-by-category</div>
-              <div class="output">
-                <div
-                  v-for="category in courseCategories"
-                  :key="category.name"
-                  class="course-category"
-                >
-                  <div class="category-header">
-                    <q-icon :name="category.icon" class="text-hack-green" />
-                    <span class="category-name">{{ category.name }}</span>
-                    <span class="category-count"
-                      >({{ category.courses.length }}
-                      {{
-                        t(category.courses.length === 1 ? 'education.course' : 'education.courses')
-                      }})</span
-                    >
-                  </div>
-                  <div class="courses-list">
-                    <div v-for="course in category.courses" :key="course.name" class="course-item">
-                      <div class="course-bullet">▸</div>
-                      <div class="course-info">
-                        <span class="course-name">{{ course.name }}</span>
-                        <span class="course-platform">- {{ course.platform }}</span>
-                        <span v-if="course.duration" class="course-duration"
-                          >({{ course.duration }})</span
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="terminal-line prompt">
-                <span>DevMenfroyt@courses:~$ </span>
-                <span class="cursor-blink">|</span>
               </div>
             </div>
           </div>
@@ -198,23 +142,11 @@ interface Certification {
   id: number;
   name: string;
   issuer: string;
-  date: string;
+  date?: string;
   credentialId?: string;
   verifyUrl?: string;
   icon: string;
   badge?: string;
-}
-
-interface Course {
-  name: string;
-  platform: string;
-  duration?: string;
-}
-
-interface CourseCategory {
-  name: string;
-  icon: string;
-  courses: Course[];
 }
 
 // Data
@@ -230,6 +162,7 @@ const educationTimeline = computed<Education[]>(() => [
       t('education.edu1.a2'),
       t('education.edu1.a3'),
       t('education.edu1.a4'),
+      t('education.edu1.a5'),
     ],
     icon: 'school',
     iconClass: 'text-hack-green',
@@ -239,25 +172,13 @@ const educationTimeline = computed<Education[]>(() => [
     institution: t('education.edu2.institution'),
     period: t('education.edu2.period'),
     description: t('education.edu2.desc'),
-    achievements: [
-      t('education.edu2.a1'),
-      t('education.edu2.a2'),
-      t('education.edu2.a3'),
-      t('education.edu2.a4'),
-    ],
+    achievements: [t('education.edu2.a1'), t('education.edu2.a2')],
     icon: 'cloud',
     iconClass: 'text-hack-green',
   },
 ]);
 
 const certifications = computed<Certification[]>(() => [
-  {
-    id: 1,
-    name: 'AWS Academy Cloud Developing',
-    issuer: 'AWS Training',
-    date: 'Nov 2025',
-    icon: 'cloud',
-  },
   {
     id: 2,
     name: 'Cloud Computing (AWS, Azure, GCP)',
@@ -287,19 +208,17 @@ const certifications = computed<Certification[]>(() => [
     icon: 'analytics',
   },
   {
+    id: 7,
+    name: t('education.cert.dotnet'),
+    issuer: 'Microsoft Learn · 40 h',
+    icon: 'code',
+  },
+  {
     id: 6,
     name: 'Store Listing Certificate',
     issuer: 'Google Play Academy',
     date: '2025',
     icon: 'android',
-  },
-]);
-
-const courseCategories = computed<CourseCategory[]>(() => [
-  {
-    name: t('education.courseCat.webDev'),
-    icon: 'language',
-    courses: [{ name: '.NET', platform: 'Microsoft Learn', duration: '40h' }],
   },
 ]);
 
@@ -624,77 +543,6 @@ const openUrl = (url: string) => {
   }
 }
 
-// Courses Section
-.courses-section {
-  padding: 2rem 0 4rem;
-
-  .terminal-wrapper {
-    max-width: 900px;
-    margin: 0 auto;
-  }
-
-  .course-category {
-    margin-bottom: 2rem;
-
-    &:last-child {
-      margin-bottom: 0;
-    }
-
-    .category-header {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      margin-bottom: 0.75rem;
-      color: $hack-green;
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 600;
-      font-size: 0.95rem;
-
-      .category-count {
-        color: #8b949e;
-        font-size: 0.82rem;
-        font-weight: 400;
-      }
-    }
-
-    .courses-list {
-      padding-left: 1.5rem;
-
-      .course-item {
-        display: flex;
-        gap: 0.6rem;
-        padding: 0.4rem 0;
-        color: #c9d1d9;
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 0.82rem;
-
-        .course-bullet {
-          color: $hack-green;
-          flex-shrink: 0;
-        }
-
-        .course-info {
-          flex: 1;
-
-          .course-name {
-            color: $hack-white;
-            font-weight: 500;
-          }
-
-          .course-platform {
-            color: $hack-green;
-          }
-
-          .course-duration {
-            color: #8b949e;
-            margin-left: 0.5rem;
-          }
-        }
-      }
-    }
-  }
-}
-
 // Responsive Design
 @media (max-width: 1024px) {
   .certifications-section {
@@ -788,28 +636,6 @@ const openUrl = (url: string) => {
     .certifications-grid {
       grid-template-columns: repeat(2, 1fr);
       gap: 0.6rem;
-    }
-  }
-
-  .courses-section {
-    .course-category {
-      margin-bottom: 1.25rem;
-
-      .category-header {
-        font-size: 0.82rem;
-      }
-
-      .courses-list {
-        padding-left: 0.75rem;
-
-        .course-item .course-name {
-          font-size: 0.875rem;
-        }
-        .course-platform,
-        .course-duration {
-          font-size: 0.75rem;
-        }
-      }
     }
   }
 
