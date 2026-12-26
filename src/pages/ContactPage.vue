@@ -129,6 +129,10 @@
                       <span class="text-hack-green">Name:</span> James Mendoza
                     </div>
                     <div class="info-line">
+                      <span class="text-hack-green">Email:</span>
+                      <a :href="`mailto:${contactEmail}`" class="info-link">{{ contactEmail }}</a>
+                    </div>
+                    <div class="info-line">
                       <span class="text-hack-green">Location:</span> {{ t('contact.location') }}
                     </div>
                     <div class="info-line">
@@ -156,6 +160,18 @@
               </div>
             </div>
 
+            <nav class="contact-links" :aria-label="t('contact.linksLabel')">
+              <a
+                v-for="link in contactLinks"
+                :key="link.href"
+                :href="link.href"
+                :class="['hack-button', { primary: link.primary }]"
+                v-bind="link.attrs"
+              >
+                <q-icon :name="link.icon" />
+                {{ link.label }}
+              </a>
+            </nav>
             <img
               src="/images/duo-hacker.webp"
               :alt="t('contact.mascotAlt')"
@@ -195,6 +211,32 @@ const form = ref({
   subject: '',
   message: '',
 });
+
+const contactEmail = 'jamesfrankmendozarios@gmail.com';
+const newTab = { target: '_blank', rel: 'noopener noreferrer' };
+
+const contactLinks = computed(() => [
+  {
+    label: t('contact.downloadCv'),
+    href: '/cv/James-Mendoza-CV.pdf',
+    icon: 'download',
+    primary: true,
+    attrs: { download: 'James-Mendoza-CV.pdf' },
+  },
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/menfroyt-dev/',
+    icon: 'fab fa-linkedin',
+    attrs: newTab,
+  },
+  {
+    label: 'GitHub',
+    href: 'https://github.com/james250920',
+    icon: 'fab fa-github',
+    attrs: newTab,
+  },
+  { label: t('contact.emailLink'), href: `mailto:${contactEmail}`, icon: 'mail', attrs: {} },
+]);
 
 const subjectOptions = computed(() => [
   t('contact.opt.collaboration'),
@@ -440,6 +482,34 @@ const sendMessage = async () => {
           display: flex;
           gap: 0.5rem;
           font-size: 0.82rem;
+        }
+      }
+    }
+
+    .info-link {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-all;
+
+      &:hover {
+        color: $hack-green;
+      }
+    }
+
+    .contact-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+
+      .hack-button {
+        padding: 0 0.75rem;
+        text-decoration: none;
+        white-space: nowrap;
+
+        // The CV is the main action: give it its own row
+        &.primary {
+          grid-column: 1 / -1;
         }
       }
     }
