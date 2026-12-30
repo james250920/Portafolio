@@ -156,36 +156,8 @@ const { t } = useLanguage();
 const roles = computed(() => [t('hero.role'), t('hero.role2')]);
 const { chars: roleChars } = useTextScramble(roles);
 
-// SEO: Meta tags dinámicos para la página principal
-useMeta({
-  title: 'James Frank Mendoza Rios | Desarrollador Backend | Menfroyt',
-  meta: {
-    description: {
-      name: 'description',
-      content:
-        'James Frank Mendoza Rios - Desarrollador Backend especializado en automatización y datos. APIs con .NET y Node.js, automatización con n8n y Python, cloud en AWS y Azure.',
-    },
-    ogTitle: {
-      property: 'og:title',
-      content: 'James Frank Mendoza Rios | Desarrollador Backend',
-    },
-    ogDescription: {
-      property: 'og:description',
-      content:
-        'Desarrollador Backend · Automatización y Datos. APIs con .NET y Node.js, n8n, Python, AWS y Azure.',
-    },
-    ogUrl: {
-      property: 'og:url',
-      content: 'https://portafolio.menfroyt-dev.com/',
-    },
-  },
-  link: {
-    canonical: {
-      rel: 'canonical',
-      href: 'https://portafolio.menfroyt-dev.com/',
-    },
-  },
-});
+// El resto de las etiquetas SEO vive en index.html; aquí solo se restaura el título al volver del 404
+useMeta({ title: 'James Frank Mendoza Rios | Desarrollador Backend | Menfroyt' });
 
 const bannerURL = `https://${import.meta.env.VITE_IMG_URL}/imagenes/img/banner-1920x1080.webp`;
 

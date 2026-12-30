@@ -157,7 +157,7 @@ const handleScroll = () => {
 onMounted(() => {
   window.addEventListener('scroll', handleScroll, { passive: true });
 
-  // Al cargar directamente una URL de sección (ej: /#/contact), hacer scroll a esa sección
+  // Al cargar directamente una URL de sección (ej: /contact), hacer scroll a esa sección
   const initialSection = PATH_TO_SECTION[route.path];
   if (initialSection && initialSection !== 'home') {
     activeSection.value = initialSection;

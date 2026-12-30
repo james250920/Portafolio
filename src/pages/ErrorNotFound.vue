@@ -10,9 +10,16 @@
 </template>
 
 <script setup lang="ts">
+import { useMeta } from 'quasar';
 import { useLanguage } from '@/composables/useLanguage';
 
 const { t } = useLanguage();
+
+// El servidor responde 200 en cualquier ruta: noindex evita que Google indexe las inexistentes
+useMeta(() => ({
+  title: `${t('notFound.title')} | Menfroyt`,
+  meta: { robots: { name: 'robots', content: 'noindex' } },
+}));
 </script>
 
 <style lang="scss" scoped>
